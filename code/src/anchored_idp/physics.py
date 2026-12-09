@@ -177,12 +177,17 @@ def cylinder_lattice(cyl_radius: float, length: float, spacing: float, sigma: fl
     return pos, q_site
 
 
-def wall_wca(h, bead_sigma, eps: float):
-    """Purely repulsive WCA wall between a bead of diameter bead_sigma and the cylinder surface, h = rho - R.
+def wall_energy(h, bead_sigma, eps: float):
+    """Repulsive WCA wall between a bead of diameter bead_sigma and the cylinder surface, h = rho - R.
 
-    The length scale is the bead radius, so the wall is soft at contact distance 2^(1/6) * bead_sigma / 2.
+    The length scale is the bead radius s = bead_sigma/2, so the wall switches off at h = 2^(1/6) s.
+    Below h = 0.8 s a linear ramp with matching slope takes over; this mirrors forces.cylinder_wall_force exactly.
     """
     h = np.asarray(h, dtype=float)
-    s = 0.5 * np.asarray(bead_sigma)
-    u = 4 * eps * ((s / h) ** 12 - (s / h) ** 6) + eps
-    return np.where(h < 2 ** (1 / 6) * s, u, 0.0)
+    s = 0.5 * float(bead_sigma)
+    hlo = 0.8 * s
+    hh = np.maximum(h, hlo)
+    wca = 4 * eps * ((s / hh) ** 12 - (s / hh) ** 6) + eps
+    slope = 4 * eps * (12 * s**12 / hlo**13 - 6 * s**6 / hlo**7)
+    ramp = slope * np.clip(hlo - h, 0.0, None)
+    return np.where(h < 2 ** (1 / 6) * s, wca + ramp, 0.0)
