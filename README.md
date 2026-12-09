@@ -1,0 +1,48 @@
+# Anchored disordered peptide near a charged cylinder
+
+A minimal, validated simulation of a short intrinsically disordered peptide tethered by one end next to a uniformly charged cylinder.
+It is meant as a starting point for more complex projects.
+
+- **Peptide model:** [CALVADOS 2](https://github.com/KULL-Centre/CALVADOS), one bead per residue, with Histatin 5 (24 residues) as the test sequence.
+- **Engine:** [OpenMM](https://openmm.org) 8.
+- **Anchor:** the N-terminal bead is held at a fixed point by a stiff harmonic spring, 1 nm above the cylinder surface.
+- **Cylinder:** infinitely long, radius 5 nm, uniform surface charge; screened (Debye–Hückel) electrostatics plus a repulsive wall.
+
+Each main piece is built twice, once with the package API and once from scratch, and the two are checked against each other.
+
+## Contents
+
+| Path | What it is |
+|---|---|
+| [`code/`](code/) | Python package, scripts and tests ([`code/README.md`](code/README.md) explains the layout) |
+| [`reports/report.md`](reports/report.md) | Write-up: model, validation, results, references |
+| [`reports/figures/`](reports/figures/) | Figures for the report |
+| [`reports/data/`](reports/data/) | Small JSON summaries behind the figures |
+| [`PROJECT.md`](PROJECT.md) | The original project brief |
+
+## Quick start
+
+Requires [uv](https://docs.astral.sh/uv/).
+All dependency versions, including the CALVADOS git commit, are locked in `code/uv.lock`.
+
+```bash
+cd code
+uv sync
+uv run pytest                        # fast equivalence and physics checks
+export PROJECTDIR=/somewhere/big     # simulation output goes to $PROJECTDIR/anchored_idp_cylinder
+uv run python scripts/validate.py    # quick validation runs (minutes)
+bash scripts/run_all.sh 7            # long runs (about 25 min each, run in parallel)
+uv run python scripts/analyze.py     # report figures
+```
+
+## Status
+
+Work in progress.
+The model, the validation suite and the quick checks are done.
+The long runs and the results sections of the report are in progress.
+
+## License
+
+GPL-3.0; see [`LICENSE`](LICENSE).
+This matches CALVADOS, which the code imports and whose residue parameter table is bundled in `code/data/residues_CALVADOS2.csv`.
+OpenMM and the other dependencies are installed under their own licenses.
