@@ -6,6 +6,8 @@ authors = [
     { name = "Jun Allard", email = "jun.allard@uci.edu" }
 ]
 requires-python = ">=3.12"
+license = "GPL-3.0-only"
+license-files = ["../LICENSE"]
 dependencies = [
     "calvados",
     "matplotlib>=3.11.2",
