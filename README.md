@@ -10,6 +10,12 @@ It is meant as a starting point for more complex projects.
 
 Each main piece is built twice, once with the package API and once from scratch, and the two are checked against each other.
 
+![Hst5 anchored next to an uncharged and a charged cylinder](reports/figures/anchored_hst5.gif)
+
+*Histatin 5 anchored next to an uncharged cylinder (left) and a negatively charged one (right), looking along the cylinder axis.
+Blue beads are positive residues, red are negative, grey are neutral; the cross is the anchor point.
+One frame per nanosecond of a 200 ns run.*
+
 ## Contents
 
 | Path | What it is |
@@ -33,6 +39,7 @@ export PROJECTDIR=/somewhere/big     # simulation output goes to $PROJECTDIR/anc
 uv run python scripts/validate.py    # quick validation runs (minutes)
 bash scripts/run_all.sh 7            # long runs (about 25 min each, run in parallel)
 uv run python scripts/analyze.py     # report figures
+uv run python scripts/render.py      # snapshots, GIF, and an MP4 movie in $PROJECTDIR
 ```
 
 ## Status

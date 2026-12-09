@@ -265,6 +265,29 @@ Anchored Hst5 at different cylinder charges σ.
 (d) Rg split into parts along the cylinder axis, around it, and perpendicular to the surface.
 Error bars are ±2 standard errors and are mostly smaller than the markers.*
 
+### Snapshots
+
+Figure 6 shows the peptide at three moments, next to an uncharged and a strongly charged cylinder.
+We look down the cylinder axis, so the cylinder appears as a disc on the left.
+Beads are drawn to scale and coloured by charge.
+Next to the charged cylinder, the positive beads (blue) stay close to the surface.
+Next to the uncharged cylinder, the peptide drifts away from it more freely.
+
+![Snapshots](figures/snapshots.png)
+
+*Figure 6.
+Hst5 at 50, 100 and 150 ns, next to an uncharged cylinder (top) and a cylinder with σ = −0.75 e nm⁻² (bottom).
+The view looks along the cylinder axis.
+The cross marks the anchor point.*
+
+The animation below shows the same two runs side by side, one frame per nanosecond.
+Consecutive frames are largely independent shapes, because the chain moves a lot in 1 ns at this low friction.
+So the animation shows the range of shapes the peptide takes, not its real motion.
+A smoother 40-second movie (one frame per 0.2 ns) is written to `$PROJECTDIR/anchored_idp_cylinder/movies/anchored_hst5.mp4` by `code/scripts/render.py`.
+It is not stored in the repository.
+
+![Animation](figures/anchored_hst5.gif)
+
 ## Limitations
 
 - **Linear screening.**
@@ -310,6 +333,7 @@ uv run pytest
 uv run python scripts/validate.py
 bash scripts/run_all.sh 7
 uv run python scripts/analyze.py
+uv run python scripts/render.py
 ```
 
 Simulation output goes to `$PROJECTDIR/anchored_idp_cylinder/`.
