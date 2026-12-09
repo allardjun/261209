@@ -267,8 +267,11 @@ Error bars are ±2 standard errors and are mostly smaller than the markers.*
 
 ### Snapshots
 
-Figure 6 shows the peptide at three moments, next to an uncharged and a strongly charged cylinder.
-We look down the cylinder axis, so the cylinder appears as a disc on the left.
+The simulation is fully 3D, with the cylinder axis along z.
+Figure 6 shows the peptide at three moments, next to an uncharged and a strongly charged cylinder, from two directions.
+The **end view** looks along the cylinder axis, so the cylinder appears as a disc.
+The **side view** looks across the axis, so the cylinder appears as a band with its axis running left to right.
+In both views the cylinder is at the bottom and height above the surface points up.
 Beads are drawn to scale and coloured by charge.
 Next to the charged cylinder, the positive beads (blue) stay close to the surface.
 Next to the uncharged cylinder, the peptide drifts away from it more freely.
@@ -276,11 +279,14 @@ Next to the uncharged cylinder, the peptide drifts away from it more freely.
 ![Snapshots](figures/snapshots.png)
 
 *Figure 6.
-Hst5 at 50, 100 and 150 ns, next to an uncharged cylinder (top) and a cylinder with σ = −0.75 e nm⁻² (bottom).
-The view looks along the cylinder axis.
-The cross marks the anchor point.*
+Hst5 at 50, 100 and 150 ns, next to an uncharged cylinder (top two rows) and a cylinder with σ = −0.75 e nm⁻² (bottom two rows).
+Each moment is shown in the end view and the side view.
+The cross marks the anchor point.
+Both views are flat projections.
+In the side view, a bead beside the cylinder can appear to overlap the band, because the surface curves away from the viewer there.
+Beads behind the cylinder are hidden by it.*
 
-The animation below shows the same two runs side by side, one frame per nanosecond.
+The animation below shows both runs in both views, one frame per nanosecond.
 Consecutive frames are largely independent shapes, because the chain moves a lot in 1 ns at this low friction.
 So the animation shows the range of shapes the peptide takes, not its real motion.
 A smoother 40-second movie (one frame per 0.2 ns) is written to `$PROJECTDIR/anchored_idp_cylinder/movies/anchored_hst5.mp4` by `code/scripts/render.py`.

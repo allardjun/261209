@@ -12,7 +12,9 @@ Each main piece is built twice, once with the package API and once from scratch,
 
 ![Hst5 anchored next to an uncharged and a charged cylinder](reports/figures/anchored_hst5.gif)
 
-*Histatin 5 anchored next to an uncharged cylinder (left) and a negatively charged one (right), looking along the cylinder axis.
+*Histatin 5 anchored next to an uncharged cylinder (left) and a negatively charged one (right).
+Top: looking along the cylinder axis.
+Bottom: looking across it, with the axis running left to right.
 Blue beads are positive residues, red are negative, grey are neutral; the cross is the anchor point.
 One frame per nanosecond of a 200 ns run.*
 
