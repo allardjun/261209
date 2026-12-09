@@ -1,0 +1,78 @@
+{
+  "equivalence": {
+    "n_conformations": 100,
+    "per_term": {
+      "bonds": {
+        "max_abs_diff_kJmol": 0.0,
+        "max_abs_energy_kJmol": 60.80060759219074
+      },
+      "ashbaugh_hatch": {
+        "max_abs_diff_kJmol": 4.440892098500626e-15,
+        "max_abs_energy_kJmol": 12.228729116185391
+      },
+      "debye_huckel": {
+        "max_abs_diff_kJmol": 9.051291017136975e-06,
+        "max_abs_energy_kJmol": 3.6444915989187625
+      },
+      "anchor": {
+        "max_abs_diff_kJmol": 0.0,
+        "max_abs_energy_kJmol": 11.158666934572574
+      },
+      "cylinder_elec": {
+        "max_abs_diff_kJmol": 0.0,
+        "max_abs_energy_kJmol": 0.9225911312724348
+      },
+      "cylinder_wall": {
+        "max_abs_diff_kJmol": 0.0,
+        "max_abs_energy_kJmol": 0.0
+      }
+    },
+    "max_force_diff_kJmolnm": 6.83383552768646e-06,
+    "max_force_kJmolnm": 609.1476590759797
+  },
+  "cylinder": {
+    "radius_nm": 5.0,
+    "sigma_e_per_nm2": -0.2,
+    "kappa_per_nm": 1.2697404632607479,
+    "u_contact_kT_salt_inside": -0.46837385720322366,
+    "u_contact_kT_salt_excluded": -0.8677165921823284,
+    "table_max_rel_err": 2.4424906541753444e-14,
+    "lattice_max_rel_err": {
+      "0.8": 0.03867539006938692,
+      "0.4": 0.0003474946518138289,
+      "0.2": 9.427880560131108e-06,
+      "0.1": 8.223637115722937e-08,
+      "0.05": 8.227688663708932e-08
+    }
+  },
+  "anchor": {
+    "expected_msd_nm2": 0.0007308412641356697,
+    "api": {
+      "msd_nm2": 0.000730483256266889,
+      "sem": 4.771628505743772e-06,
+      "ratio": 0.9995101427815463,
+      "ratio_sem": 0.006528953330771414,
+      "kinetic_T_ratio": 0.9997313140030801
+    },
+    "abinitio": {
+      "msd_nm2": 0.0007309837127954233,
+      "sem": 4.633936601440255e-06,
+      "ratio": 1.0001949105322099,
+      "ratio_sem": 0.006340551401295855,
+      "kinetic_T_ratio": 0.9980168652913277
+    }
+  },
+  "boltzmann": {
+    "mean_h_exact_nm": 1.3080124447714356,
+    "api": {
+      "mean_h_nm": 1.3385848317070366,
+      "sem": 0.03331718331536941,
+      "max_abs_density_diff": 0.03572140950834485
+    },
+    "abinitio": {
+      "mean_h_nm": 1.2568354902682384,
+      "sem": 0.03782366216289009,
+      "max_abs_density_diff": 0.059082270308752016
+    }
+  }
+}
