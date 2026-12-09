@@ -120,6 +120,7 @@ def part_crosscheck():
     ax[0].set_ylabel("Mean height above surface (nm)")
     ax[0].set_title("a  Height per residue (±2 SEM)", loc="left", fontsize=9)
     ax[0].legend(fontsize=7)
+    ax[1].set_xlim(0, 6)
     ax[1].set_xlabel("Height above surface, h (nm)")
     ax[1].set_ylabel("Bead density (1/nm)")
     ax[1].set_title("b  All beads", loc="left", fontsize=9)
