@@ -1,0 +1,21 @@
+# Python build and environment artifacts.
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Simulation output belongs in $PROJECTDIR, never in the repo.
+# These patterns catch anything written here by mistake.
+*.dcd
+*.chk
+*.npz
+*.xml
+output/
+
+# Editor and OS clutter.
+.DS_Store
+.idea/
+.vscode/
