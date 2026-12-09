@@ -33,6 +33,7 @@ Only small figures and JSON summaries are written into the repo, under `reports/
 | `scripts/run_all.sh` | All long runs (about 25 min each, run in parallel). |
 | `scripts/simulate.py` | One run; see `--help`. |
 | `scripts/analyze.py` | Analysis of the long runs and the report figures. |
+| `scripts/render.py` | Snapshots, a GIF for the report, and an MP4 movie (written to the output root), all from saved trajectories. |
 
 ## Reproducing the report
 
@@ -42,6 +43,7 @@ uv run pytest
 uv run python scripts/validate.py          # equivalence, cylinder, anchor, boltzmann
 bash scripts/run_all.sh 7                  # 9 long runs, 7 at a time
 uv run python scripts/analyze.py           # free, crosscheck, sweep
+uv run python scripts/render.py            # snapshots, movie, gif
 ```
 
 ## Using it as a starting point
