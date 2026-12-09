@@ -37,9 +37,9 @@ uv run python scripts/analyze.py     # report figures
 
 ## Status
 
-Work in progress.
-The model, the validation suite and the quick checks are done.
-The long runs and the results sections of the report are in progress.
+The minimal simulation is complete and validated.
+The two pipelines (CALVADOS API and ab initio) agree with each other, with exact Boltzmann results, and with the measured size of free Histatin 5.
+See the [report](reports/report.md) for the checks, a sweep over cylinder charge, and known limitations.
 
 ## License
 
